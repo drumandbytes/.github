@@ -86,7 +86,7 @@ cached around the race calendar instead of a fixed TTL.<br>
 
 ### 🛡️ Privacy
 
-**[Delistd](https://delistd.dev/?ref=org-profile)** (formerly eraser), free, open-source data-broker removal.
+**[Delistd](https://delistd.dev/?ref=org-profile)**, free, open-source data-broker removal.
 Sends GDPR/CCPA opt-out requests to 1,000+ brokers worldwide automatically, with EU-specific handling.<br>
 <sub>
 <a href="https://delistd.dev/?ref=org-profile"><img src="https://img.shields.io/badge/live-delistd.dev-2b8a3e?style=flat-square" alt="Live site"></a>
