@@ -87,7 +87,7 @@ cached around the race calendar instead of a fixed TTL.<br>
 ### 🛡️ Privacy
 
 **[Delistd](https://delistd.dev/?ref=org-profile)**, free, open-source data-broker removal.
-Sends GDPR/CCPA opt-out requests to 1,000+ brokers worldwide automatically, with EU-specific handling.<br>
+Covers about 1,300 data brokers: it emails GDPR/CCPA deletion requests to the 1,000+ that take them by email, from your own mailbox, and lists the opt-out page for most of the rest. It also keeps a deletion checklist for 1,589 social media, shopping and dating services. The web interface comes in 35 languages, and you can [try the demo in your browser](https://delistd.dev/try/?ref=org-profile).<br>
 <sub>
 <a href="https://delistd.dev/?ref=org-profile"><img src="https://img.shields.io/badge/live-delistd.dev-2b8a3e?style=flat-square" alt="Live site"></a>
 <a href="https://github.com/drumandbytes/delistd/stargazers"><img src="https://img.shields.io/github/stars/drumandbytes/delistd?style=flat-square" alt="Stars"></a>
